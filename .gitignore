@@ -1,0 +1,11 @@
+# Roblox place files (build them from the code instead)
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+
+# Mac
+.DS_Store
+
+# Editors
+.vscode/
